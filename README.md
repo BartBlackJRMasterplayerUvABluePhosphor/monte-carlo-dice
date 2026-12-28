@@ -34,3 +34,7 @@ Orange dots show exact probabilities calculated from all
 Totals 10 and 11 are the most likely, each with a probability
 of 12.5%. Results vary slightly each run because the simulation
 uses random rolls.
+
+## Example result
+
+![Simulated and exact probabilities for three dice](dice_distribution.png)
